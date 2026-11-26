@@ -1,14 +1,12 @@
-from etudiant import Etudiant, ajouter_etudiant, supprimer_etudiant, afficher_etudiants
+from note import Note, ajouter_note, afficher_notes, calculer_moyenne
 
 def afficher_message():
     print("Bienvenue")
 
-ajouter_etudiant(Etudiant("Dammak", "Eya"))
-ajouter_etudiant(Etudiant("Ali", "Ahmed"))
+ajouter_note(Note("Python", 18))
+ajouter_note(Note("Java", 16))
 
 afficher_message()
-afficher_etudiants()
+afficher_notes()
 
-supprimer_etudiant("Ali")
-print("Après suppression :")
-afficher_etudiants()
+print("Moyenne :", calculer_moyenne())
