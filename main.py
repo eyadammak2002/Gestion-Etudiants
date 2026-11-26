@@ -1,7 +1,7 @@
 from note import Note, ajouter_note, afficher_notes, calculer_moyenne
 
 def afficher_message():
-    print("Bienvenue dans la gestion des notes")
+    print("Bienvenue dans la gestion des étudiants et des notes")
 ajouter_note(Note("Python", 18))
 ajouter_note(Note("Java", 16))
 
