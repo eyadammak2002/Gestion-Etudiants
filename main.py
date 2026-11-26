@@ -10,3 +10,6 @@ afficher_message()
 afficher_notes()
 
 print("Moyenne :", calculer_moyenne())
+
+def afficher_message():
+    print("Bienvenue dans la gestion des étudiants")
