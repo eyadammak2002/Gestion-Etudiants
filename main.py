@@ -1,12 +1,19 @@
-from etudiant import Etudiant
-from note import Note
+from etudiant import Etudiant, ajouter_etudiant, supprimer_etudiant, afficher_etudiants
+
 
 def afficher_message():
-    print("Bienvenue")
+    print("Bienvenue dans la gestion des étudiants !")
 
-etudiant = Etudiant("Dammak", "Eya")
-note = Note("Python", 18)
+
+ajouter_etudiant(Etudiant("Dammak", "Eya"))
+ajouter_etudiant(Etudiant("Ali", "Ahmed"))
 
 afficher_message()
-etudiant.afficher()
-note.afficher()
+
+print("\nListe des étudiants :")
+afficher_etudiants()
+
+supprimer_etudiant("Ali")
+
+print("\nAprès suppression :")
+afficher_etudiants()
