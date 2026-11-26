@@ -11,3 +11,6 @@ Application Python de gestion des étudiants et de leurs notes.
 - Python
 - Git
 - GitHub
+
+## Auteur
+Eya Dammak
